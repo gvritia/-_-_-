@@ -1,0 +1,9 @@
+# Visual Studio / .NET ignore
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vsidx
+*.sln.docstates
